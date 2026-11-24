@@ -1,4 +1,4 @@
-﻿# Urban Scooter — Full-Stack QA Automation Suite
+# Urban Scooter — Full-Stack QA Automation Suite
 
 Automated Web UI, mobile environment, and REST API test suites for the **Urban Scooter** delivery application, built in Python to validate order form validation rules, Android emulator configuration, and courier API endpoints.
 
